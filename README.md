@@ -94,14 +94,9 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats-vineet.vercel.app/api?username=Juliocesar1704&theme=github_dark&show_icons=true&include_all_commits=true&hide_border=true" 
-    style="display: inline-block; width: 52%;" 
-  /> 
-  <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Juliocesar1704&langs_count=8&layout=compact&theme=github_dark&hide_border=true" 
-    style="display: inline-block; width: 40%;" 
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Juliocesar1704&theme=github_dark&show_icons=true&hide_border=true" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juliocesar1704&theme=github_dark&layout=compact&hide_border=true&langs_count=6" height="195" />
 </div>
-
 
 <div align="center">
   
